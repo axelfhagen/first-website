@@ -6,4 +6,6 @@ end: "2026-07"
 draft: false
 ---
 
-Three weeks in Peru, June into July.
+Four weeks in Peru, June into July, mostly up in the mountains.
+
+Around Cusco: Pallay Punchu, the Salkantay trek, Ollantaytambo and Cusco itself. Around Huaraz: Hatun Machay, Laguna Churup, the Santa Cruz trek and Nevado Mateo.
